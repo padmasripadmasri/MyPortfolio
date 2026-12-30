@@ -23,4 +23,4 @@ created to showcase my skills and projects.
 3. Open index.html in a browser.
 
 ## Live Website
-Add your GitHub Pages link here.
+https://github.com/padmasripadmasri/MyPortfolio
