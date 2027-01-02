@@ -23,4 +23,4 @@ created to showcase my skills and projects.
 3. Open index.html in a browser.
 
 ## Live Website
-https://github.com/padmasripadmasri/MyPortfolio
+https://padmasripadmasri.github.io/FUTURE_FS_01
